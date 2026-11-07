@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DE CALIPH FARM</title>
+  <meta name="description" content="DE CALIPH FARM: fresh livestock, poultry, milk and eggs. Browse what we have and enquire on WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌾</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">DE CALIPH FARM</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="cattle.html">Cattle</a>
+      <a href="poultry.html">Poultry</a>
+      <a href="products.html">Farm Products</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+        <section class="hero">
+      <video class="hero-video" autoplay muted playsinline preload="none"
+        poster="images/hero.jpg"
+        data-videos="videos-web/cattle 1.mp4, videos-web/poultry 1.mp4, videos-web/products.mp4"
+        data-captions="Cattle, Poultry, Farm Products"></video>
+      <div class="hero-overlay"></div>
+
+      <div class="wrap">
+        <h1>Honest farming, fresh from our land.</h1>
+        <p>Livestock, poultry and fresh farm products from DE CALIPH FARM. Pick a category to see what we have in stock.</p>
+        <a href="#categories" class="btn btn-gold">Browse the farm</a>
+      </div>
+      <a href="#categories" class="scroll-hint" aria-label="Scroll to categories">&darr;</a>
+    </section>
+
+    <section class="cats" id="categories" aria-label="Farm categories">
+      <div class="wrap cat-grid">
+
+        <a href="cattle.html" class="cat-card">
+        <div class="photo">
+    <img src="images/cattle.webp" alt="Cows grazing on the farm" width="960" height="540" loading="lazy" decoding="async"></div>
+  <h2>Cattle</h2>
+          <p>Cows, sheep and goats raised on open pasture.</p>
+          <div class="meta">
+            <span>3 types</span>
+            <span class="go" aria-hidden="true">&#10140;</span>
+          </div>
+        </a>
+
+        <a href="poultry.html" class="cat-card">
+          <div class="photo">
+  <img src="images/poultry.webp" alt="Free-range chickens" width="960" height="640" loading="lazy" decoding="async">
+</div>
+          <h2>Poultry</h2>
+          <p>Free-range chickens and turkeys.</p>
+          <div class="meta">
+            <span>2 types</span>
+            <span class="go" aria-hidden="true">&#10140;</span>
+          </div>
+        </a>
+
+        <a href="products.html" class="cat-card">
+          <div class="photo">
+  <img src="images/products.webp" alt="Fresh milk and eggs" width="960" height="640" loading="lazy" decoding="async">
+</div>
+          <h2>Farm Products</h2>
+          <p>Fresh milk and eggs from our animals.</p>
+          <div class="meta">
+            <span>4 products</span>
+            <span class="go" aria-hidden="true">&#10140;</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+        <section class="about">
+      <div class="wrap about-box">
+        <h2>About DE CALIPH FARM</h2>
+        <p>We raise cattle and poultry and produce fresh milk and eggs on our own land. Everything you see on this site is available to order, and we're happy to answer questions about our animals and products.</p>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+
+      <div>
+        <h2>DE CALIPH FARM</h2>
+        <p>Fresh livestock, poultry, milk and eggs, raised with care.</p>
+      </div>
+
+      <div>
+        <h3>Contact us</h3>
+        <ul>
+          <li><a href="https://wa.me/233241234567" target="_blank" rel="noopener">WhatsApp: +233 24 123 4567</a></li>
+          <li><a href="tel:+233241234567">Call: +233 24 123 4567</a></li>
+          <li><a href="mailto:info@decaliphfarm.com">info@decaliphfarm.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Visit us</h3>
+        <ul>
+           <li>Your town, Your region</li>
+          <li>Monday to Saturday, 8am to 5pm</li>
+        </ul>
+        <button class="btn btn-gold" onclick="window.open('https://maps.app.goo.gl/c4ui33DKbXHLsdKm8', 'Navrongo')">Get Directions</button>
+      </div>
+
+      <div>
+        <h3>Browse</h3>
+        <ul>
+          <li><a href="cattle.html">Cattle</a></li>
+          <li><a href="poultry.html">Poultry</a></li>
+          <li><a href="products.html">Farm Products</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="wrap footer-bottom">
+      &copy; 2026 DE CALIPH FARM. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
